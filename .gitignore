@@ -1,0 +1,52 @@
+# =====================
+# 数据文件（含隐私，不上传）
+# =====================
+*.xlsx
+*.xls
+*.csv
+*_wos.txt
+keti_wos.txt
+kegai_wos.txt
+lunwen_wos.txt
+
+# =====================
+# 分析输出（不上传）
+# =====================
+*.pdf
+*.html
+*.png
+分学校*/
+（静态图）*/
+（网页版）*/
+
+# =====================
+# Python 环境
+# =====================
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# =====================
+# Jupyter
+# =====================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# =====================
+# 系统文件
+# =====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================
+# IDE
+# =====================
+.vscode/settings.json
+.idea/
