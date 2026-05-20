@@ -95,3 +95,26 @@ Builds an independent analysis view for each school. All schools are processed a
 ## License
 
 MIT
+
+---
+
+## Citation
+
+If you use this toolkit in your research, please cite it as follows.
+
+**APA**
+
+```
+lofophil. (2024). Teacher Research Analytics Toolkit [Software]. GitHub. https://github.com/lofophil/teacher-research-analytics
+```
+
+**BibTeX**
+
+```bibtex
+@software{lofophil2024teacher,
+  author  = {lofophil},
+  title   = {Teacher Research Analytics Toolkit},
+  year    = {2024},
+  url     = {https://github.com/lofophil/teacher-research-analytics}
+}
+```
