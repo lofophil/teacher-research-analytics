@@ -1,0 +1,22 @@
+{
+  "upload_type": "software",
+  "title": "Teacher Research Analytics Toolkit: bibliometric analysis of teacher research outputs in Chinese K-12 education",
+  "creators": [
+    {
+      "name": "Liu, Fei",
+      "orcid": "0009-0008-1880-293X"
+    }
+  ],
+  "description": "A bibliometric-inspired toolkit for quantitative analysis of teacher research outputs (research projects, academic papers, curriculum reform results) in Chinese K-12 education contexts. Raw Excel records are converted to Web of Science compatible plain-text format, then analysed at both regional and school level: institution and author frequency statistics, sliding-window topic evolution, topic factor extraction (KMO test, principal axis factoring, Varimax rotation), and author collaboration networks with ForceAtlas2 layout and community detection. Each module produces both interactive HTML and print-ready static PDF output.",
+  "license": "MIT",
+  "keywords": [
+    "bibliometrics",
+    "scientometrics",
+    "teacher research",
+    "K-12 education",
+    "topic evolution",
+    "factor analysis",
+    "collaboration network",
+    "China"
+  ]
+}
