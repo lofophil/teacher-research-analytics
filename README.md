@@ -1,5 +1,7 @@
 # Teacher Research Analytics Toolkit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21510361.svg)](https://doi.org/10.5281/zenodo.21510361)
+
 A bibliometric-inspired toolkit for quantitative analysis of teacher research outputs (projects, papers, curriculum reform results) in Chinese K-12 education contexts.
 
 ---
@@ -100,21 +102,19 @@ MIT
 
 ## Citation
 
-If you use this toolkit in your research, please cite it as follows.
+If you use this toolkit in your research, please cite the archived release.
 
 **APA**
-
-```
-lofophil. (2024). Teacher Research Analytics Toolkit [Software]. GitHub. https://github.com/lofophil/teacher-research-analytics
-```
-
 **BibTeX**
 
 ```bibtex
-@software{lofophil2024teacher,
-  author  = {lofophil},
-  title   = {Teacher Research Analytics Toolkit},
-  year    = {2024},
-  url     = {https://github.com/lofophil/teacher-research-analytics}
+@software{liu_teacher_research_analytics_2026,
+  author    = {Liu, Fei},
+  title     = {Teacher Research Analytics Toolkit: bibliometric analysis of
+               teacher research outputs in Chinese K-12 education},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.21510361},
+  url       = {https://doi.org/10.5281/zenodo.21510361}
 }
 ```
